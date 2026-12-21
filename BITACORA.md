@@ -31,3 +31,5 @@ Repite este apartado por cada tarea y sustituye las indicaciones con hechos comp
 - El agente verificó con Python la conversión de UTC a Bogotá, los días de la semana, el saldo del lote y la variación de duración de Autorizaciones. El saldo coincide en cantidad con la cola. Falta conciliar los registros individuales.
 - Privacidad. En una etapa posterior a la preparación inicial, el agente extrajo los anexos originales en la carpeta local ignorada por Git y los consultó durante el análisis previo. El diagnóstico usa cifras y referencias sin transcribir datos de pacientes. No se incorporaron anexos al control de versiones.
 - Quedan pendientes la revisión del candidato, sus propias comprobaciones y el registro de la sesión depurada que apruebe. No se realizaron acciones en producción.
+
+El candidato confirmó que el comportamiento descrito para los cinco robots coincide con su lectura y propuso una tabla de resumen. Codex incorporó la tabla y simplificó la redacción. En Informes internos se precisó que solo se revisaron tres de los 18 mensajes.
