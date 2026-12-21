@@ -24,3 +24,10 @@ Repite este apartado por cada tarea y sustituye las indicaciones con hechos comp
 1. [Qué delegaría a un agente.]
 2. [Qué nunca delegaría.]
 3. [Qué verificaría antes de actuar en producción.]
+
+## Parte 1 — Diagnóstico del turno del 19 de octubre de 2026
+
+- Codex redactó `DIAGNOSTICO.md` a partir del análisis previo de los anexos A, B y C en esta conversación. Separó la causa de la caída de los fallos de recuperación y señaló qué hipótesis siguen abiertas.
+- El agente verificó con Python la conversión de UTC a Bogotá, los días de la semana, el saldo del lote y la variación de duración de Autorizaciones. El saldo coincide en cantidad con la cola. Falta conciliar los registros individuales.
+- Privacidad. En una etapa posterior a la preparación inicial, el agente extrajo los anexos originales en la carpeta local ignorada por Git y los consultó durante el análisis previo. El diagnóstico usa cifras y referencias sin transcribir datos de pacientes. No se incorporaron anexos al control de versiones.
+- Quedan pendientes la revisión del candidato, sus propias comprobaciones y el registro de la sesión depurada que apruebe. No se realizaron acciones en producción.
