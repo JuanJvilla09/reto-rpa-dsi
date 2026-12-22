@@ -2,9 +2,9 @@ RETO RPA DSI | GUÍA LOCAL
 ==========================
 
 El ZIP contiene un repositorio Git en la rama main, sin conexión a GitHub.
-La preparación ya está hecha. Empieza por el diagnóstico. Los archivos main.py
-y tests/test_main.py solo contienen comentarios hasta la parte 4. No instales
-paquetes. No hay servicios, base de datos ni servidor que iniciar.
+El analizador está en script.py y las pruebas en tests/test_turno.py.
+Solo necesitas Python 3.7 o posterior. No hay paquetes que instalar
+ni servicios que iniciar.
 
 1. ABRIR EL PROYECTO EN WINDOWS
 
@@ -101,17 +101,17 @@ Deben pasar al menos tres pruebas, incluida la de enmascaramiento.
 Un resultado de cero pruebas indica que la solución sigue pendiente.
 Prueba primero el programa con datos ficticios.
 
-    py -3 -X utf8 main.py
+    py -3 -X utf8 script.py
 
 Para producir la salida con los anexos del reto, trabaja en tu equipo sin
 dar acceso al agente. En PowerShell usa cmd para guardar el texto en UTF-8.
 
-    cmd.exe /d /c "py -3 -X utf8 main.py > privado\revision.txt"
+    cmd.exe /d /c "py -3 -X utf8 script.py > privado\revision.txt"
     $LASTEXITCODE
 
 En Linux o macOS, el comando equivalente y su comprobación son los siguientes.
 
-    python3 -X utf8 main.py > privado/revision.txt
+    python3 -X utf8 script.py > privado/revision.txt
     echo $?
 
 Continúa solo si el código es 0. Abre privado/revision.txt localmente.

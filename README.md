@@ -1,8 +1,9 @@
-# Reto técnico de RPA Operations Analyst
-Etapa inicial. El analizador y las pruebas están pendientes de la parte 4.
-Usa Python 3 y Git. El proyecto solo requiere la biblioteca estándar de Python.
-Desde la raíz, guarda las entradas locales en `anexos/A.log`, `anexos/B.csv` y `anexos/C.txt`.
-En Windows, una vez implementado, ejecuta `py -3 -X utf8 main.py`.
-Para las pruebas ejecuta `py -3 -X utf8 -m unittest discover -s tests -v`.
-En Linux o macOS sustituye `py -3` por `python3`.
-Consulta [INSTRUCCIONES.txt](INSTRUCCIONES.txt) para preparar el entorno y revisar la salida antes de publicarla.
+# Analizador del turno RPA
+Python 3.7 o posterior, solo biblioteca estándar. Ejecuta los comandos desde la raíz del proyecto.
+Guarda las entradas locales en UTF-8 en `anexos/A.log`, `anexos/B.csv` y `anexos/C.txt`.
+El CSV debe incluir su encabezado y C debe conservar la tabla de colas de la parte 1.
+- Pruebas con datos ficticios: `python3 -X utf8 -m unittest discover -s tests -v`
+- Informe en consola: `python3 -X utf8 script.py`
+- En Windows sustituye `python3` por `py -3`.
+El informe distingue las omisiones del log, compara duraciones con los tres primeros días programados y separa las DLQ.
+Para entregar `SALIDA.txt`, guarda y revisa el informe en privado según [INSTRUCCIONES.txt](INSTRUCCIONES.txt). No publiques los anexos.
